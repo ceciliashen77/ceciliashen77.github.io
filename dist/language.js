@@ -2,6 +2,7 @@
 const chineseTranslations = {
   "news-nav": "最新动态",
   "news-heading": "最新动态",
+  "news-emerging-scholars-2026": "我将于 2026 年 12 月 3 日，在多伦多大学生命历程与老龄化研究所的 <a href=\"https://aging.utoronto.ca/events/seminars/\">Emerging Scholars Research Seminar Series</a> 中，报告我关于残障照护与父母寿命的研究。",
   "news-gsa-2026": "我将在美国老年学会（GSA）2026 年度科学会议上，报告我关于残障照护与死亡风险的研究！",
   "global-a-1": "跳至正文",
   "global-a-2": "沈梁麒<span aria-hidden=\"true\">.</span>",
